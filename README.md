@@ -1,5 +1,13 @@
 # Jenkins Scripted Pipeline Lab Exercise - Your First Pipeline with GitHub
 
+> **📁 Setup Guides Location**: Detailed setup guides are located in the parent folder `SETUP_GUIDES/` including:
+> - Quick Start Guide (5 minutes)
+> - GitHub Setup Guide
+> - Jenkins Setup Guide
+> - Visual Step-by-Step Diagrams
+> 
+> This README contains the complete lab exercise and reference material.
+
 ## Overview
 
 This lab teaches you how to create and run a **Jenkins Scripted Pipeline** using GitHub as the source control repository. You'll learn the fundamentals of Jenkins automation by building and testing a simple Java application through a complete CI/CD pipeline.
